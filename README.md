@@ -8,13 +8,15 @@ $ `aws configure`
 
 $ `pip install virtualenv`
 
-$ `virtualenv -p python3.11 venv`
+$ `virtualenv -p python3.15 venv`
 
 $ `source venv/bin/activate`
 
 $ `pip install -r requirements.txt`
 
 ## To deploy project:
+
+$ `rm -f zappa_settings.json` (for new deployment)
 
 $ `zappa init`
 
@@ -36,10 +38,6 @@ $ `zappa deploy dev`
 ## To delete project deployment:
 
 $ `zappa undeploy dev`
-
-## To run the server in local env:
-
-$ `python hello.py`
 
 ## To run the app in localhost:
 

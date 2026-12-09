@@ -1,0 +1,18 @@
+{
+    "dev": {
+        "aws_region": "us-west-2",
+        "app_function": "hello.app",
+        "exclude": [
+            "boto3",
+            "dateutil",
+            "botocore",
+            "s3transfer",
+            "concurrent"
+        ],
+        "num_retained_versions": 5,
+        "profile_name": "default",
+        "project_name": "zappa-demo",
+        "runtime": "python3.15",
+        "s3_bucket": "zappa-hi4mnj2th"
+    }
+}
